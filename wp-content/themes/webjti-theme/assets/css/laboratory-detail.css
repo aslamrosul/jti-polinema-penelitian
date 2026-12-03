@@ -900,8 +900,26 @@
   border: 1px solid var(--neutral-03, #E5E7EB);
 }
 
-
-/* === DOSEN LAINNYA FILTER & CARD ENHANCEMENTS === */
+/* === DOSEN LAINNYA FILTER & CARD ENHANCEMENTS v2 === */
+.sidebar-menu-text {
+  flex: 1;
+}
+.sidebar-menu-count {
+  flex-shrink: 0;
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #F3F4F6;
+  color: #4B5563;
+  align-self: center;
+}
+.sidebar-menu-item.active .sidebar-menu-count {
+  background: #FFEDD5;
+  color: #C2410C;
+}
 .dosen-filter-bar {
   display: flex;
   flex-direction: column;
@@ -914,6 +932,9 @@
   gap: 8px;
 }
 .dosen-filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border: 1px solid var(--neutral-03, #E5E7EB);
   background: #ffffff;
   color: var(--neutral-08, #374151);
@@ -921,6 +942,7 @@
   padding: 7px 14px;
   font-size: 13px;
   font-weight: 500;
+  text-decoration: none;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -935,6 +957,7 @@
 }
 .dosen-search-input {
   width: 100%;
+  box-sizing: border-box;
   padding: 11px 14px 11px 40px;
   border: 1px solid var(--neutral-03, #E5E7EB);
   border-radius: 12px;
@@ -978,25 +1001,63 @@
   color: #1D4ED8;
   border: 1px solid #BFDBFE;
 }
-.penelitian-nonlab-banner {
-  margin-top: 24px;
-  padding: 18px 22px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #FFFBF7 0%, #FFF7ED 100%);
+.psdku-simta-box {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #FFFBF7;
   border: 1px solid #FED7AA;
+}
+.psdku-simta-box__title {
+  margin: 0 0 8px 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #9A3412;
+}
+.psdku-simta-links {
   display: flex;
   flex-wrap: wrap;
+  gap: 8px;
+}
+.psdku-simta-link {
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #FDBA74;
+  color: #9A3412;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: none;
 }
-.penelitian-nonlab-banner h3 {
-  margin: 0 0 4px 0;
-  font-size: 16px;
-  color: #1F2937;
+.psdku-simta-link:hover {
+  background: #FFEDD5;
 }
-.penelitian-nonlab-banner p {
-  margin: 0;
-  font-size: 13.5px;
-  color: #4B5563;
+.lab-org-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+@media (max-width: 768px) {
+  .lab-org-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-title--hero,
+  .page-hero .section-title--hero {
+    font-size: clamp(22px, 6.8vw, 34px);
+    line-height: 1.25;
+    word-break: break-word;
+  }
+  .single-laboratory__content-blocks,
+  .content-block,
+  .lab-team-card,
+  .lab-team-card__info,
+  .lab-team-card__name,
+  .lab-team-card__meta,
+  .psdku-simta-link {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+  }
 }
