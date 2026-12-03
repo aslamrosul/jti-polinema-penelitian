@@ -1,0 +1,63 @@
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D7hrqfV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D5hr6fV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D6_r6fV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D7hr6fV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D7Tr6fV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D4_qKfV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D4GqKfV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D5hqKfV.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Chivo Mono';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("files/mFThWbgRxKvF_Z5eQMO9qRMrJJrnKNtC3D5IqKfV.ttf") format('truetype');
+}
